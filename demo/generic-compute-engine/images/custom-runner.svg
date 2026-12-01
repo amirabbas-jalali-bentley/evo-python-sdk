@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5b6b70"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="330" fill="#ffffff"/>
+
+  <g fill="#1d2b2f">
+    <rect x="20" y="30" width="260" height="220" rx="14" fill="#eef3f4" stroke="#8fa3a8" stroke-width="2"/>
+    <text x="40" y="76" font-size="23" font-weight="bold">1. Find the runner</text>
+    <text x="40" y="118" font-size="18">The file's location</text>
+    <text x="40" y="144" font-size="18">is the registration:</text>
+    <text x="40" y="184" font-size="16" font-family="Menlo, Consolas, monospace">overrides/</text>
+    <text x="40" y="208" font-size="16" font-family="Menlo, Consolas, monospace">geostatistics/kriging.py</text>
+
+    <rect x="320" y="30" width="260" height="220" rx="14" fill="#fdf0e3" stroke="#d9822b" stroke-width="2.5"/>
+    <text x="340" y="76" font-size="23" font-weight="bold">2. Its own part</text>
+    <text x="340" y="118" font-size="18">KrigingParameters builds</text>
+    <text x="340" y="144" font-size="18">the request, and the</text>
+    <text x="340" y="170" font-size="18">checks a schema can't</text>
+    <text x="340" y="196" font-size="18">express run here</text>
+
+    <rect x="620" y="30" width="260" height="220" rx="14" fill="#eef3f4" stroke="#8fa3a8" stroke-width="2"/>
+    <text x="640" y="76" font-size="23" font-weight="bold">3. The usual path</text>
+    <text x="640" y="118" font-size="18">The same checks,</text>
+    <text x="640" y="144" font-size="18">conversions and</text>
+    <text x="640" y="170" font-size="18">submission as any</text>
+    <text x="640" y="196" font-size="18">other task</text>
+
+    <rect x="920" y="30" width="260" height="220" rx="14" fill="#fdf0e3" stroke="#d9822b" stroke-width="2.5"/>
+    <text x="940" y="76" font-size="23" font-weight="bold">4. Its own result</text>
+    <text x="940" y="118" font-size="18">The job's result</text>
+    <text x="940" y="144" font-size="18">comes back as</text>
+    <text x="940" y="170" font-size="18">KrigingResult, with</text>
+    <text x="940" y="196" font-size="18">its helpers</text>
+  </g>
+  <g stroke="#5b6b70" stroke-width="3" marker-end="url(#arrow)">
+    <line x1="284" y1="140" x2="315" y2="140"/>
+    <line x1="584" y1="140" x2="615" y2="140"/>
+    <line x1="884" y1="140" x2="915" y2="140"/>
+  </g>
+
+  <g font-size="18" fill="#1d2b2f">
+    <rect x="300" y="286" width="26" height="20" rx="4" fill="#eef3f4" stroke="#8fa3a8" stroke-width="2"/>
+    <text x="336" y="302">The engine, the same for every task</text>
+    <rect x="680" y="286" width="26" height="20" rx="4" fill="#fdf0e3" stroke="#d9822b" stroke-width="2.5"/>
+    <text x="716" y="302">The custom runner, for kriging only</text>
+  </g>
+</svg>
