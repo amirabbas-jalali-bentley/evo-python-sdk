@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5b6b70"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="280" fill="#ffffff"/>
+
+  <g fill="#1d2b2f">
+    <rect x="30" y="40" width="340" height="200" rx="14" fill="#eef3f4" stroke="#8fa3a8" stroke-width="2"/>
+    <text x="55" y="92" font-size="25" font-weight="bold">1. Find the task</text>
+    <text x="55" y="142" font-size="20">in the platform's catalogue,</text>
+    <text x="55" y="172" font-size="20">fetched once, then cached</text>
+
+    <rect x="430" y="40" width="340" height="200" rx="14" fill="#e3f1ef" stroke="#1d7874" stroke-width="2.5"/>
+    <text x="455" y="92" font-size="25" font-weight="bold">2. Check and convert</text>
+    <text x="455" y="142" font-size="20">names, required inputs, ranges;</text>
+    <text x="455" y="172" font-size="20">SDK objects become links</text>
+    <text x="455" y="214" font-size="19" fill="#1d7874">mistakes stop here</text>
+
+    <rect x="830" y="40" width="340" height="200" rx="14" fill="#eef3f4" stroke="#8fa3a8" stroke-width="2"/>
+    <text x="855" y="92" font-size="25" font-weight="bold">3. Send, then open</text>
+    <text x="855" y="142" font-size="20">the job runs on the platform;</text>
+    <text x="855" y="172" font-size="20">results open with .load()</text>
+  </g>
+  <g stroke="#5b6b70" stroke-width="3" marker-end="url(#arrow)">
+    <line x1="374" y1="140" x2="425" y2="140"/>
+    <line x1="774" y1="140" x2="825" y2="140"/>
+  </g>
+</svg>
